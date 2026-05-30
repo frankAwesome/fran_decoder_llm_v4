@@ -1,0 +1,58 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Virtualenvs ----
+.venv/
+venv/
+env/
+.env
+
+# ---- Project artifacts (large / regenerable) ----
+outputs/
+data/
+plots/
+*.log
+
+# Keep the small JSON configs tracked.
+!configs/
+!configs/**
+
+# ---- Checkpoints / model files anywhere ----
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.tfrecord
+
+# ---- HuggingFace / datasets caches ----
+.cache/
+hf_cache/
+
+# ---- TensorBoard / training logs ----
+events.out.tfevents.*
+logs/
+runs/
+
+# ---- IDE / editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini

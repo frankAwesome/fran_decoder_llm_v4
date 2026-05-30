@@ -1,0 +1,29 @@
+# Pinned for reproducibility. The TF version below is the most recent
+# Linux/CUDA-supported release at the time this project was set up. On
+# native Windows TF >= 2.11 has no GPU support — use WSL2 (see README).
+tensorflow[and-cuda]==2.16.1 ; sys_platform == "linux"
+tensorflow==2.16.1            ; sys_platform != "linux"
+
+# Data + tokenization
+datasets==2.20.0
+tokenizers==0.19.1
+sentencepiece==0.2.0
+transformers==4.43.3
+
+# Eval metrics
+nltk==3.9.1
+rouge-score==0.1.2
+
+# Plotting
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Misc
+numpy>=1.26,<2.1
+tqdm==4.66.5
+psutil==6.0.0
+gputil==1.4.0
+
+# NOTE: `tensorflow-addons` is intentionally NOT pinned here — it was officially
+# deprecated by Google in 2024 and no longer ships wheels for modern TF/Python.
+# Anything we'd have used it for (e.g. AdamW) is now built into tf.keras.
